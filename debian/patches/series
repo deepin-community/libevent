@@ -1,2 +1,11 @@
 0001-Always-build-with-no-undefined.patch
 evutil_secure_rng_add_bytes_noop.patch
+security/0001-evdns-Fix-out-of-bounds-write-in-dnsname_to_labels.patch
+security/0002-bufferevent-Fix-heap-out-of-bounds-write-via-AF_UNIX.patch
+security/0003-evrpc-Fix-integer-overflow-in-evtag_unmarshal_header.patch
+security/0004-Fix-a-dangling-pointer-in-evbuffer_add_buffer_refere.patch
+security/0005-http-Reject-headers-containing-CRLF.patch
+security/0006-http-Treat-CRLF-strictly-in-HTTP-chunks.patch
+security/0007-http-Tighten-acceptable-headers-to-prevent-request-s.patch
+security/0008-http-Discard-trailers.patch
+security/0009-evrpc-Fix-out-of-bounds-read-in-decode_tag_internal.patch

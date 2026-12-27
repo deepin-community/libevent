@@ -1,3 +1,12 @@
+libevent (2.1.12-stable-8deepin3) unstable; urgency=high
+
+  * Backport the security fixes from libevent 2.1.13-stable:
+    CVE-2026-63379, CVE-2026-63381, CVE-2026-63382, CVE-2026-63383,
+    CVE-2026-63384, CVE-2026-63385, CVE-2026-63387, CVE-2026-63388.
+  * d/symbols: Add the two internal symbols introduced by these fixes.
+
+ -- Alvaro Samudio <25090546+alvarosamudio@users.noreply.github.com>  Sun, 27 Dec 2026 02:00:00 -0500
+
 libevent (2.1.12-stable-8deepin2) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
